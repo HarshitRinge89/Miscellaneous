@@ -1,11 +1,13 @@
 Contents
 1. Data Structures
 Implementations of commonly used data structures in C++ and Java.
+
 Stack
 - Stack using arrays — C++: [`stack.cpp`](DSA-C++/stack.cpp)
 - Stack using arrays — Java: [`stack.java`](DSA-Java/stack.java)
 - Stack using linked list — C++: [`Stack(LinkedList).cpp`](DSA-C++/Stack(LinkedList\).cpp)
 - Stack using linked list — Java: [`Stack(LinkedList).java`](DSA-Java/Stack(LinkedList\).java)
+
 Queue
 - Queue implementation — C++: [`queue.cpp`](DSA-C++/queue.cpp)
 - Queue implementation — Java: [`queue.java`](DSA-Java/queue.java)
@@ -15,17 +17,21 @@ Queue
 - Double-ended queue (Deque) — C++: [`doubleEndedQueue.cpp`](DSA-C++/doubleEndedQueue.cpp)
 - Circular queue using linked list — C++: [`CircularQueue(LinkedList).cpp`](DSA-C++/CircularQueue(LinkedList\).cpp)
 - Circular queue ticket distribution — C++: [`ticketdistributionCircularQueue.cpp`](ticketdistributionCircularQueue.cpp)
+
 Linked Lists
 - Linked list — C++: [`LinkedList.cpp`](DSA-C++/LinkedList.cpp)
 - Linked list — Java: [`LinkedList.java`](DSA-Java/LinkedList.java)
 - Doubly linked list — C++: [`DoublyLinkedList.cpp`](DSA-C++/DoublyLinkedList.cpp)
+- Doubly linked list — Java : [`DoublyLinkedList.java`](DSA-java/DoublyLinkedList.java)
 - Circular linked list — C++: [`circularLinkedList.cpp`](DSA-C++/circularLinkedList.cpp)
+
 Trees and Heaps
 - Binary tree — C++: [`binarytree.cpp`](DSA-C++/binarytree.cpp)
 - Binary tree — Java: [`BinaryTree.java`](DSA-Java/BinaryTree.java)
 - Binary heap — C++: [`binaryHeap.cpp`](DSA-C++/binaryHeap.cpp)
 - Binary heap — Java: [`binaryHeap.java`](DSA-Java/binaryHeap.java)
 2. Algorithms
+
 Searching and Graph Traversal
 - Linear/simple search — C++: [`search.cpp`](DSA-C++/search.cpp)
 - Binary search — Java: [`binarysearch.java`](DSA-Java/binarysearch.java)
@@ -33,6 +39,7 @@ Searching and Graph Traversal
 - Breadth-First Search (BFS) — Java: [`bfs.java`](DSA-Java/bfs.java)
 - Depth-First Search (DFS) — C++: [`dfs.cpp`](DSA-C++/dfs.cpp)
 - Depth-First Search (DFS) — Java: [`dfs.java`](DSA-Java/dfs.java)
+
 Sorting
 - Bubble sort — C++: [`bubbleSort.cpp`](DSA-C++/bubbleSort.cpp)
 - Bubble sort — Java: [`bubbleSort.java`](DSA-Java/bubbleSort.java)
@@ -44,11 +51,14 @@ Sorting
 - Heap sort — Java: [`heapsort.java`](DSA-Java/heapsort.java)
 - Insertion sort — Java: [`insertionSort.java`](DSA-Java/insertionSort.java)
 - Merge sort — Java: [`mergeSort.java`](DSA-Java/mergeSort.java)
+
 Stack-Based Expression Conversion
 - Infix to Prefix conversion — C++: [`PNconvertor.cpp`](PNconvertor.cpp)
 - Infix to Postfix conversion — C++: [`RPNconvertor.cpp`](RPNconvertor.cpp)
+
 Other Algorithms
 - Strassen's matrix multiplication — Java: [`StrassenMatrixAlgo.java`](DSA-Java/StrassenMatrixAlgo.java)
+
 3. Math and Utility Programs
 - Matrix calculator — Java: [`Matrixcalc.java`](Matrixcalc.java)
 - Number/unit converter — C++: [`convertor.cpp`](convertor.cpp)
@@ -59,8 +69,9 @@ Other Algorithms
 - Average CPU consumption of Java processes — Java: [`averageCpuConsumption.java`](averageCpuConsumption.java)
 - XOR cipher — Java: [`XORcipher.java`](XORcipher.java)
 - Morse code generator — Java: [`morsecodegen.java`](morsecodegen.java)
+
 4. Applications
 - Contact manager — Java: [`contactmanager.java`](contactmanager.java)
 - Terminal-based RPG — Java: [`terminalRPG.java`](terminalRPG.java)
 - Ticket distribution system using a circular queue — C++: [`ticketdistributionCircularQueue.cpp`](ticketdistributionCircularQueue.cpp)
-- CSS FOrmatter — Java: [`CSSformatter.java`](CSSformatter.java)
+- CSS Formatter — Java: [`CSSformatter.java`](CSSformatter.java)
