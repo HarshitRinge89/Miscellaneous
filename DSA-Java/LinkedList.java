@@ -3,7 +3,7 @@ class Node{
     int data;
     Node next;
 }
-public class LinkedList{
+class LinkedList{
     static Scanner sc = new Scanner(System.in);
     Node head;
     public void insert(int data){

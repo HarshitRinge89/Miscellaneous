@@ -6,6 +6,7 @@ public class binarysearch {
             System.out.println("Enter the Element: ");
             arr[i]=sc.nextInt();
         }
+        sc.close();
     }
     public static int sort(int n,int[] arr,int choice){
         int temp=0;
@@ -81,6 +82,7 @@ public class binarysearch {
             else{
                 System.out.println("Invalid Choice!");
             }
+            sct.close();
         }
     }
     public static void main(String[] Args){

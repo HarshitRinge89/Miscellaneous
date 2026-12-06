@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Stack{
+class Stack{
     static int top=-1;
     static int size=5;
     static int arr[]=new int[size];
@@ -60,6 +60,7 @@ public class Stack{
                 case 5: System.out.println("Menu Exited");break;
                 default: System.out.println("Invalid Choice ");
             }
+            sc.close();
         }
         while(ch!=5);
     }

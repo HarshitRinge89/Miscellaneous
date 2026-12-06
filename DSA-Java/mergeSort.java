@@ -14,7 +14,7 @@ public class mergeSort {
     }
     private static void merge(ArrayList<Integer> original,int left,int mid,int right){
         ArrayList<Integer> larr = new ArrayList<>();
-        ArrayList<Integer> rarr = new ArrayList<>();;
+        ArrayList<Integer> rarr = new ArrayList<>();
         for(int i=left;i<=mid;i++){
             larr.add(original.get(i));
         }
@@ -45,13 +45,13 @@ public class mergeSort {
             k++;
         }
     }
-    public static void mergeSort(ArrayList<Integer> original,int left,int right){
+    public static void mergeSorter(ArrayList<Integer> original,int left,int right){
         if(left>=right){
             return;
         }
         int mid=left+(right-left)/2;
-        mergeSort(original,left,mid);
-        mergeSort(original, mid+1, right);
+        mergeSorter(original,left,mid);
+        mergeSorter(original, mid+1, right);
         merge(original, left, mid, right);
         System.out.println("\nAfter Sorting");
     }
@@ -70,7 +70,7 @@ public class mergeSort {
             switch (choice) {
                 case 1: insert(original);break;
                 case 2: display(original);break;
-                case 3: mergeSort(original,0,original.size()-1);break;
+                case 3: mergeSorter(original,0,original.size()-1);break;
                 case 4: System.out.println("Menu Exited! ");break;
                 default: System.out.println("Invalid Choice! ");break;
             }

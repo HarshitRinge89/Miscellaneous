@@ -30,6 +30,7 @@ Trees and Heaps
 - Binary tree — Java: [`BinaryTree.java`](DSA-Java/BinaryTree.java)
 - Binary heap — C++: [`binaryHeap.cpp`](DSA-C++/binaryHeap.cpp)
 - Binary heap — Java: [`binaryHeap.java`](DSA-Java/binaryHeap.java)
+
 2. Algorithms
 
 Searching and Graph Traversal
@@ -58,6 +59,7 @@ Stack-Based Expression Conversion
 
 Other Algorithms
 - Strassen's matrix multiplication — Java: [`StrassenMatrixAlgo.java`](DSA-Java/StrassenMatrixAlgo.java)
+- Fractional Knapsack — Java: [`knapsack.java`](DSA-Java/knapsack.java)
 
 3. Math and Utility Programs
 - Matrix calculator — Java: [`Matrixcalc.java`](Matrixcalc.java)

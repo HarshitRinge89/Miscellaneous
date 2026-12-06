@@ -12,7 +12,7 @@ public class bubbleSort {
             x=sc.next().charAt(0);
         }
     }
-    public static void bubbleSort(ArrayList<Integer> original){
+    public static void bubbleSorter(ArrayList<Integer> original){
         for(int i=0;i<original.size()-1;i++){
             boolean sorted=false;
             for(int j=0;j<original.size()-i-1;j++){
@@ -44,7 +44,7 @@ public class bubbleSort {
             switch (choice) {
                 case 1: insert(original);break;
                 case 2: display(original);break;
-                case 3: bubbleSort(original);break;
+                case 3: bubbleSorter(original);break;
                 case 4: System.out.println("Menu Exited! ");break;
                 default: System.out.println("Invalid Choice! ");break;
             }

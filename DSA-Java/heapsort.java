@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class heapSort{
+class heapSort{
     int size,capacity;
     int arr[];
     int i=size;

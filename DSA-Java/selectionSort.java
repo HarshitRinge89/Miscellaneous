@@ -12,7 +12,7 @@ public class selectionSort {
             x=sc.next().charAt(0);
         }
     }
-    public static void selectionSort(ArrayList<Integer> original){
+    public static void selectionSorter(ArrayList<Integer> original){
         for(int i=0;i<original.size()-1;i++){
             int min=i;
             for(int j=i+1;j<original.size();j++){
@@ -43,7 +43,7 @@ public class selectionSort {
             switch (choice) {
                 case 1: insert(original);break;
                 case 2: display(original);break;
-                case 3: selectionSort(original);break;
+                case 3: selectionSorter(original);break;
                 case 4: System.out.println("Menu Exited! ");break;
                 default: System.out.println("Invalid Choice! ");break;
             }

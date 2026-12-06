@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 import java.util.Scanner;
-public class Solution {
+public class quickSort {
     static Scanner sc= new Scanner(System.in);
     public static void insert(ArrayList<Integer> original){
         char x= 'y';
@@ -28,11 +28,11 @@ public class Solution {
         og.set(end,temp);
         return i+1;
     }
-    public static void quickSort(ArrayList<Integer> original,int start,int end){
+    public static void quickSorter(ArrayList<Integer> original,int start,int end){
         if(start<end){
             int pi=partition(original, start, end);
-            quickSort(original, start,pi-1);
-            quickSort(original, pi+1,end);
+            quickSorter(original, start,pi-1);
+            quickSorter(original, pi+1,end);
         }
     }
     public static void display(ArrayList<Integer> original){
@@ -45,7 +45,7 @@ public class Solution {
         ArrayList<Integer> original = new ArrayList<>();
         insert(original);
         display(original);
-        quickSort(original,0,original.size()-1);
+        quickSorter(original,0,original.size()-1);
         display(original);
         sc.close();
     }

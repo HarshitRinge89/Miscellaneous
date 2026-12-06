@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class binaryheap{
+class binaryheap{
     int size,capacity;
     int arr[];
     int i=size;
