@@ -30,6 +30,7 @@ Trees and Heaps
 - Binary tree — Java: [`BinaryTree.java`](DSA-Java/BinaryTree.java)
 - Binary heap — C++: [`binaryHeap.cpp`](DSA-C++/binaryHeap.cpp)
 - Binary heap — Java: [`binaryHeap.java`](DSA-Java/binaryHeap.java)
+- Prefix Tree — Java: [`prefixTree.java`](DSA-Java/prefixTree.java)
 
 2. Algorithms
 
