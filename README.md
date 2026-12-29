@@ -58,6 +58,10 @@ Stack-Based Expression Conversion
 - Infix to Prefix conversion — C++: [`PNconvertor.cpp`](PNconvertor.cpp)
 - Infix to Postfix conversion — C++: [`RPNconvertor.cpp`](RPNconvertor.cpp)
 
+Hashing
+- HashSet (Linked List Implementation) — Java: [`hashset.java`](DSA-Java/hashset.java)
+- HashMap (Linked List Implementation) — Java: [`hashmap.java`](DSA-Java/hashmap.java)
+
 Other Algorithms
 - Strassen's matrix multiplication — Java: [`StrassenMatrixAlgo.java`](DSA-Java/StrassenMatrixAlgo.java)
 - Fractional Knapsack — Java: [`knapsack.java`](DSA-Java/knapsack.java)
