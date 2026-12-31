@@ -5,18 +5,19 @@ Implementations of commonly used data structures in C++ and Java.
 Stack
 - Stack using arrays — C++: [`stack.cpp`](DSA-C++/stack.cpp)
 - Stack using arrays — Java: [`stack.java`](DSA-Java/stack.java)
-- Stack using linked list — C++: [`Stack(LinkedList).cpp`](DSA-C++/Stack(LinkedList\).cpp)
-- Stack using linked list — Java: [`Stack(LinkedList).java`](DSA-Java/Stack(LinkedList\).java)
+- Stack using linked list — C++: [`Stack(LinkedList).cpp`](DSA-C++/Stack(LinkedList).cpp)
+- Stack using linked list — Java: [`Stack(LinkedList).java`](DSA-Java/Stack(LinkedList).java)
 
 Queue
 - Queue implementation — C++: [`queue.cpp`](DSA-C++/queue.cpp)
 - Queue implementation — Java: [`queue.java`](DSA-Java/queue.java)
-- Queue using linked list — C++: [`QueueLinkedList.cpp`](DSA-C++/QueueLinkedList.cpp)
-- Queue using linked list — Java: [`Queue(Linked List).java`](DSA-Java/Queue(Linked List\).java)
+- Queue using linked list — C++: [`Queue(Linked List).cpp`](DSA-C++/QueueLinkedList.cpp)
+- Queue using linked list — Java: [`Queue(Linked List).java`](DSA-Java/Queue(Linked%20List).java)
 - Priority queue — C++: [`priorityQueue.cpp`](DSA-C++/priorityQueue.cpp)
 - Double-ended queue (Deque) — C++: [`doubleEndedQueue.cpp`](DSA-C++/doubleEndedQueue.cpp)
-- Circular queue using linked list — C++: [`CircularQueue(LinkedList).cpp`](DSA-C++/CircularQueue(LinkedList\).cpp)
+- Circular queue using linked list — C++: [`CircularQueue(LinkedList).cpp`](DSA-C++/CircularQueue(LinkedList).cpp)
 - Circular queue ticket distribution — C++: [`ticketdistributionCircularQueue.cpp`](ticketdistributionCircularQueue.cpp)
+- Deque Implementation — Java: [`Deque.java`](DSA-Java/Deque.java)
 
 Linked Lists
 - Linked list — C++: [`LinkedList.cpp`](DSA-C++/LinkedList.cpp)
@@ -57,10 +58,14 @@ Sorting
 Stack-Based Expression Conversion
 - Infix to Prefix conversion — C++: [`PNconvertor.cpp`](PNconvertor.cpp)
 - Infix to Postfix conversion — C++: [`RPNconvertor.cpp`](RPNconvertor.cpp)
+- Monotonic Stack — Java: [`monotoniStack.java`](monotonicStack.java)
 
 Hashing
 - HashSet (Linked List Implementation) — Java: [`hashset.java`](DSA-Java/hashset.java)
 - HashMap (Linked List Implementation) — Java: [`hashmap.java`](DSA-Java/hashmap.java)
+
+Backtracking
+- Backtracking algorithms — Java: [`Backtracking.java`](Backtracking.java)
 
 Other Algorithms
 - Strassen's matrix multiplication — Java: [`StrassenMatrixAlgo.java`](DSA-Java/StrassenMatrixAlgo.java)
