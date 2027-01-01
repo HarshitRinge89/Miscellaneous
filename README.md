@@ -67,11 +67,14 @@ Hashing
 Backtracking
 - Backtracking algorithms — Java: [`Backtracking.java`](Backtracking.java)
 
+Dynamic programming 
+- Fractional Knapsack — Java: [`knapsack.java`](DSA-Java/knapsack.java)
+- Fibbonacci & Sieve of Eratosthenes — Java: [`fibonacci.java](DSA-Java/fibonacci.java)
+- 0/1 Knapsack — Java : [`knapsackDP.java`](DSA-Java/knapsackDP.java)
+- Kadane's Algorithm — Java: [`Kadane.java`](DSA-Java/Kadane.java)
+
 Other Algorithms
 - Strassen's matrix multiplication — Java: [`StrassenMatrixAlgo.java`](DSA-Java/StrassenMatrixAlgo.java)
-- Fractional Knapsack — Java: [`knapsack.java`](DSA-Java/knapsack.java)
-- Fibbonacci Sequence — Java: [`fibonacci.java](DSA-Java/fibonacci.java)
-- 0/1 Knapsack — Java : [`knapsackDP.java`](DSA-Java/knapsackDP.java)
 
 3. Math and Utility Programs
 - Matrix calculator — Java: [`Matrixcalc.java`](Matrixcalc.java)
